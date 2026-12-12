@@ -21,6 +21,22 @@ Currently strengthening practical skills in **AWS, Linux, Docker, Jenkins, Terra
 
 ---
 
+## 💼 Experience
+
+### DevOps Engineer Intern — Zetheta Algorithms Pvt. Ltd.
+**Oct 2026 – Dec 2026 · Remote**
+
+- Worked on **3+ cloud and DevOps projects**, configuring **AWS and Linux environments**, setting up infrastructure, and deploying **Docker-based** applications using **Git**.
+- Completed **100+ hours** of hands-on DevOps work and **10+ deployment and automation tasks** using **Jenkins CI/CD**, performing deployment troubleshooting, log analysis, health checks, and system monitoring.
+
+### Web Development Intern — Prodigy InfoTech
+**Aug 2026 – Sep 2026 · Pune**
+
+- Developed responsive web pages using **HTML, CSS, and JavaScript**, contributing to **3+ projects** focused on interactive UI and cross-device compatibility.
+- Completed **100+ hours** of hands-on web development practice, applying debugging, functional testing, and responsive design principles.
+
+---
+
 ## 🚀 Featured Projects
 
 ### 1. Netflix-Style 3-Tier Application
